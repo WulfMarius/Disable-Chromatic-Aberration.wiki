@@ -12,7 +12,7 @@ In **The Long Dark** Chromatic Aberration creates pink-ish and green-ish edges a
 ![Normal](https://github.com/WulfMarius/Disabled-Chromatic-Aberration/blob/master/Images/normal.jpg)
 
 ![Disabled](https://github.com/WulfMarius/Disabled-Chromatic-Aberration/blob/master/Images/disabled.jpg)
-
+(Both screenshots were done using the "Ultra" quality profile.)
 
 The top left corner with 4x zoom:
 
